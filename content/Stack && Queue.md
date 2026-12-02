@@ -45,7 +45,7 @@ Files & media:
 
   
 
-![[image 17.png]]
+![](photo/image-17.png)
 
 ---
 
@@ -87,7 +87,7 @@ public class Example {
 
 ### Где используется стек
 
-![[image 19.png]]
+![](photo/image-19.png)
 
 - 🔁 **Рекурсия** — стек хранит вызовы функций
     
@@ -213,7 +213,7 @@ public class FixedCapacityArrayRepr {
 
 ### Linked List
 
-![[image 13.png]]
+![](photo/image-13.png)
 
 ```jsx
 public class LinkedListRep {
@@ -418,7 +418,7 @@ public class MyStack {
 
   
 
-![[image 14.png]]
+![](photo/image-14.png)
 
 ### 🧭 Как понять, что в задаче нужен **монотонный стек**
 
@@ -636,7 +636,7 @@ System.out.println(people.offer(person1));//false
 
 ### **Array Implementation of Queue**
 
-![[image 10.png]]
+![](photo/image-10.png)
 
 ```jsx
 public class ArrayRep {
@@ -700,7 +700,7 @@ Links
 
   
 
-![[image 3.png]]
+![](photo/image-3.png)
 
 ```jsx
 package kz.algorithm.data_structure.queue;

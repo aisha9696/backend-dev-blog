@@ -67,19 +67,19 @@ https://media.licdn.com/dms/image/v2/D5612AQH8-Fc-vAU1VA/article-cover_image-shr
 
 - **Полное двоичное дерево (Full Binary Tree)**: У каждого узла либо 0, либо 2 дочерних элемента.
 
-![[image 16.png]]
+![](photo/image-16.png)
 
 - **Идеальное двоичное дерево (Perfect Binary Tree)**: Все внутренние узлы имеют ровно два дочерних элемента, и все листовые узлы находятся на одном уровне (глубине).
 
-![[image 4.png]]
+![](photo/image-4.png)
 
 - **Сбалансированное двоичное дерево (Balanced Binary Tree)**: Разница в высоте между левым и правым поддеревьями каждого узла минимальна (как правило, не более 1).
 
-![[image 12.png]]
+![](photo/image-12.png)
 
 - **Вырожденное (Degenerate/Skewed) двоичное дерево**: Дерево, в котором каждый родительский узел имеет только одного потомка, по сути, функционирует как связанный список.
 
-![[image 9.png]]
+![](photo/image-9.png)
 
   
 
@@ -89,11 +89,11 @@ https://media.licdn.com/dms/image/v2/D5612AQH8-Fc-vAU1VA/article-cover_image-shr
 
 - **Двоичное дерево поиска (Binary Search Tree, BST)**: Упорядоченное двоичное дерево, где значения в левом поддереве меньше значения родительского узла, а значения в правом поддереве — больше. Это обеспечивает эффективный поиск (в среднем O(log n)).
 
-![[image 11.png]]
+![](photo/image-11.png)
 
 - **АВЛ-дерево (AVL Tree)**: Самобалансирующееся двоичное дерево поиска, которое гарантирует, что разница высот левого и правого поддеревьев любого узла не превышает единицы. Это обеспечивает операции поиска, вставки и удаления за время O(log n).
 
-![[image 18.png]]
+![](photo/image-18.png)
 
 - **Красно-черное дерево (Red-Black Tree)**: Еще одно самобалансирующееся двоичное дерево поиска, в котором каждый узел имеет дополнительный атрибут — цвет (красный или черный). Оно менее строго сбалансировано, чем АВЛ-дерево, но обеспечивает более быструю вставку и удаление в худшем случае за O(log n).
 - **B-дерево (B-Tree)**: Самобалансирующееся дерево поиска, в котором узел может иметь несколько дочерних элементов (не только два). Оно широко используется в базах данных и файловых системах благодаря своей эффективности при работе с данными на диске.
@@ -117,7 +117,7 @@ https://media.licdn.com/dms/image/v2/D5612AQH8-Fc-vAU1VA/article-cover_image-shr
 |**Postorder**|Left → Right → Root|
 |**Level-order**|BFS|
 
-![[image 7.png]]
+![](photo/image-7.png)
 
 > [!info] Tree Traversal Techniques - GeeksforGeeks  
 > Your All-in-One Learning Portal: GeeksforGeeks is a comprehensive educational platform that empowers learners across domains-spanning computer science and programming, school education, upskilling, commerce, software tools, competitive exams, and more.  
@@ -125,7 +125,7 @@ https://media.licdn.com/dms/image/v2/D5612AQH8-Fc-vAU1VA/article-cover_image-shr
 
 ### Pseudocode
 
-![[Снимок_экрана_2025-11-29_в_23 50 55.png]]
+![](photo/screenshot-2025-11-29-23-50-55.png)
 
   
 

@@ -27,7 +27,7 @@ Checkbox: true
 
 ## Selection Sort
 
-![[1_5WXRN62ddiM_Gcf4GDdCZg.gif]]
+![](photo/1_5WXRN62ddiM_Gcf4GDdCZg.gif)
 
 ```java
  /**

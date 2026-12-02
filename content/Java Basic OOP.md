@@ -749,7 +749,7 @@ public class TestLine {
 >  
 > https://metanit.com/java/tutorial/3.10.php  
 
-![[Untitled 7.png]]
+![](photo/untitled-7.png)
 
 Суперклассы обычно размещаются выше подклассов, поэтому на вершине наследования находится класс Object, а в самом низу Employee и Client.
 
@@ -1787,7 +1787,7 @@ class Main {
 
 На консоль будет выведен следующий результат
 
-![[Untitled 25.png]]
+![](photo/untitled-25.png)
 
 ### 4**.2 Причины использовать статические блоки**
 
