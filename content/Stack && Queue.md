@@ -355,11 +355,11 @@ public class MyStack {
 
 Отлично 👏 — теперь у нас есть **три конкретные реализации стека**:
 
-1️⃣ на **Array**,
+1. на **Array**,
 
-2️⃣ на **LinkedList** (твой класс `LinkedListRep`),
+2. на **LinkedList** (твой класс `LinkedListRep`),
 
-3️⃣ на **Queue** (твой `MyStack`).
+3. на **Queue** (твой `MyStack`).
 
 Вот подробная сравнительная таблица 👇
 
