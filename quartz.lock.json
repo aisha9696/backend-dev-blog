@@ -184,8 +184,8 @@
     "og-image": {
       "source": "github:quartz-community/og-image",
       "resolved": "https://github.com/quartz-community/og-image.git",
-      "commit": "2b5e992de438d3ef5571b072544ffd5e0fe3e12c",
-      "installedAt": "2026-12-02T17:35:30.000Z"
+      "commit": "31343c612d02c5fd22ff27a1e6035b2486be75f5",
+      "installedAt": "2026-06-26T08:17:18.959Z"
     },
     "ox-hugo": {
       "source": "github:quartz-community/ox-hugo",
