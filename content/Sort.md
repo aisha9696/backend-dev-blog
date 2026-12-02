@@ -689,3 +689,7 @@ public class QuickSort extends ComparableClass {
 https://visualgo.net/en/sorting
 
 мой гид https://github.com/aisha9696/interview/tree/main/interview/src/main/java/kz/algorithm/algorithm/sort
+
+## Связанные заметки
+
+- [[Binary Search]] — поиск по отсортированному массиву

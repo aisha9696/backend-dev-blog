@@ -375,3 +375,10 @@ Check properties of BST (i.e. on balanced tree):
 - Left of 8 is 3, right is 10
 - Subtree of 3 has 1 (left) and 6 (right)
 - Inorder traversal: 1 3 4 6 7 8 10 13 14 → sorted!
+
+## Связанные заметки
+
+- [[Binary Search]] — бинарное дерево поиска (BST)
+- [[Graph]] — дерево — частный случай графа
+- [[Stack && Queue|Stack & Queue]] — обходы в глубину и по уровням
+- [[Hash Map]] — TreeMap и красно-чёрное дерево
